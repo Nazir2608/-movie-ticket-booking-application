@@ -8,8 +8,8 @@
 		<version>3.2.3</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>in.lakshay</groupId>
-	<artifactId>MovieReviewSystemAPI</artifactId>
+	<groupId>com.nazir.ticket.booking</groupId>
+	<artifactId>MovieBookingReviewAPI</artifactId>
 	<version>3.3.0</version>
 	<name>MovieTicketBookingApp</name>
 	<description>Movie Review System with Movies and Reviews stored in MySQL</description>

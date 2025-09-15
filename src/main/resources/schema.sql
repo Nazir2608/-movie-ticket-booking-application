@@ -1,5 +1,5 @@
 -- component types for master data
--- added 2023-04-15
+-- added 20255-09-05
 CREATE TABLE IF NOT EXISTS component_types (
     id INT AUTO_INCREMENT PRIMARY KEY,
     name VARCHAR(50) NOT NULL UNIQUE  -- like 'RESERVATION_STATUS', 'PAYMENT_STATUS', etc
